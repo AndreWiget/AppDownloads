@@ -29,4 +29,6 @@ Dieser abgeleitete Katalog steht ebenfalls unter **CC BY-SA 4.0**: <https://crea
 
 This adapted catalogue is licensed under **CC BY-SA 4.0** as well. Please credit OpenNGC, the Wikipedia contributors and Astro-SNR (Wiget Informatik GmbH).
 
-Die übrigen Daten der App (Kameras, Teleskope, Filter) sind nicht Teil dieses Katalogs. / The app's other data (cameras, telescopes, filters) is not part of this catalogue.
+Die übrigen Daten der App (Kameras, Teleskope, Filter, Montierungen) sind nicht Teil dieses Katalogs. / The app's other data (cameras, telescopes, filters, mounts) is not part of this catalogue.
+
+Die App lädt ihre Katalog-Updates nicht aus diesen CSV-Dateien, sondern als signierte SQLite-Pakete aus `../catalog-db/schema-<N>/` (Manifest + `catalog-<Stand>.db.gz`). / The app downloads its catalogue updates as signed SQLite packages from `../catalog-db/`, not from these CSV files.

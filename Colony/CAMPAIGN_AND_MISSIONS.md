@@ -6,7 +6,9 @@ Dieses Dokument bietet eine vollständige, entwicklerorientierte Referenz aller 
 3. **Missions-Engine-Architektur & Phasen-Progression** (`MissionSystem`, `MissionPhase`, `ObjectiveType`)
 4. **JSON-Schemas & Verteilungs-Infrastruktur** (`AppDownloads`-Repository)
 
-> **Gegner im Spiel:** Welche Gegner jedes Kapitel und jede Extra-Mission tatsächlich hat, wie sie sich verhalten und ob jedes Level gewinnbar ist, steht in der Entwicklerdokumentation der App (`docs/LEVELS.md`, Stand: Build 100). Die Kapitelbeschreibungen unten sind die ursprüngliche Planung und weichen davon teils ab.
+> **Hinweis (Stand 23. Dezember 2026):** Diese Datei ist eine ältere Kopie (November 2026). Massgeblich ist `docs/CAMPAIGN_AND_MISSIONS.md` im App-Projekt Colony. Der Code hat inzwischen 7 Story-Kapitel (`MissionDatabase.campaigns` in `domain/model/MissionDatabase.kt`) und dazu tägliche und wöchentliche Herausforderungen; die Kapitelbeschreibungen unten sind die ursprüngliche Planung und weichen teils ab.
+>
+> **Gegner im Spiel:** Welche Gegner jedes Kapitel und jede Extra-Mission tatsächlich hat, wie sie sich verhalten und ob jedes Level gewinnbar ist, steht in der Entwicklerdokumentation der App (`docs/LEVELS.md`). Die Level-Dateien, die die App herunterlädt, sind die in `levels/` dieses Ordners.
 
 ---
 
